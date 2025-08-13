@@ -21,5 +21,9 @@ public class EstructurasEstaticas {
 
         System.out.println(d);
         System.out.println(e);
+
+        boolean t = true;
+        System.out.println(t);
+
     }
 }
